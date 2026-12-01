@@ -2,7 +2,7 @@
   "versao": "1.5.3",
   "url": "https://github.com/BrunoCoelho98/orcamento-releases/releases/download/v1.5.3/Orcamento-1.5.3-setup.exe",
   "notas": "Atas de reunião na tela inicial",
-  "versao_dados": "2026-12-01T11:05:04",
+  "versao_dados": "2026-12-01T16:28:45",
   "url_dados": "https://github.com/BrunoCoelho98/orcamento-releases/releases/download/dados/mestre.db",
-  "notas_dados": "Inseridas instruções de reunião"
+  "notas_dados": "Ajustado Cabo Potencial CE3-DS"
 }
