@@ -1,7 +1,7 @@
 {
-  "versao": "1.5.3",
-  "url": "https://github.com/BrunoCoelho98/orcamento-releases/releases/download/v1.5.3/Orcamento-1.5.3-setup.exe",
-  "notas": "Atas de reunião na tela inicial",
+  "versao": "1.5.4",
+  "url": "https://github.com/BrunoCoelho98/orcamento-releases/releases/download/v1.5.4/Orcamento-1.5.4-setup.exe",
+  "notas": "Filtro e edição por código nas listas, copiar ponto, publicar pelas atas",
   "versao_dados": "2026-12-10T16:54:56",
   "url_dados": "https://github.com/BrunoCoelho98/orcamento-releases/releases/download/dados/mestre.db",
   "notas_dados": "Adicionado novo item na lista de material"
